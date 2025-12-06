@@ -1,0 +1,19 @@
+{
+  "name": "web_term_project",
+  "version": "1.0.0",
+  "description": "This is the Term End Project for Internet Tools",
+  "main": "index.js",
+  "scripts": {
+    "sass-build": "sass --no-source-map scss:css"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aakumar7280"
+  },
+  "author": "Aarush",
+  "license": "ISC",
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "sass": "^1.94.2"
+  }
+}
